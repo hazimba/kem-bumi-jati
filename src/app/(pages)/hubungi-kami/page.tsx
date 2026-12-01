@@ -20,8 +20,8 @@ const DEFAULT_BANNER = "https://images.kembumijati.com/kem_bumi_jati_header_back
 
 const SIDE_IMAGE = "https://images.kembumijati.com/kem_bumi_jati_header_background_img/1000211449.jpg";
 
-const WHATSAPP_DISPLAY = "+60 11-1461 5206";
-const WHATSAPP_URL = "https://wa.me/601114615206";
+const WHATSAPP_DISPLAY = "+6016 229 4114";
+const WHATSAPP_URL = "https://wa.me/60162294114";
 const EMAIL = "info@kembumijati.com";
 
 const HubungiKamiPage = async () => {

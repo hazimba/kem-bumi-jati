@@ -71,7 +71,7 @@ const PricingSection = () => {
           Pilih pakej yang sesuai dengan keperluan program anda.{" "}
           <span className="text-brand-dark underline cursor-pointer">
             <a
-              href={`https://wa.me/+601114615206?text=Hi%20Kem%20Bumi%20Jati%2C%20saya%20ingin%20mendapatkan%20maklumat%20mengenai%20pakej%20program%20anda.`}
+              href={`https://wa.me/+60162294114?text=Hi%20Kem%20Bumi%20Jati%2C%20saya%20ingin%20mendapatkan%20maklumat%20mengenai%20pakej%20program%20anda.`}
               target="_blank"
               rel="noopener noreferrer">
               Hubungi Kami
@@ -204,7 +204,7 @@ const PricingSection = () => {
           Anda boleh tempah pakej mengikut bilangan peserta.{" "}
           <span className="text-brand-dark underline cursor-pointer">
             <a
-              href={`https://wa.me/+601114615206?text=Hi%20Kem%20Bumi%20Jati%2C%20saya%20ingin%20mendapatkan%20maklumat%20mengenai%20pakej%20program%20anda.`}
+              href={`https://wa.me/+60162294114?text=Hi%20Kem%20Bumi%20Jati%2C%20saya%20ingin%20mendapatkan%20maklumat%20mengenai%20pakej%20program%20anda.`}
               target="_blank"
               rel="noopener noreferrer">
               Hubungi Kami

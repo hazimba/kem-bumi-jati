@@ -72,7 +72,7 @@ const AdminSettings = () => {
 
               <div className="space-y-2">
                 <Label htmlFor="whatsapp">WhatsApp</Label>
-                <Input id="whatsapp" defaultValue="+601114615206" />
+                <Input id="whatsapp" defaultValue="+60162294114" />
               </div>
             </CardContent>
           </Card>
