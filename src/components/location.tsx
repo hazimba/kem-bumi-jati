@@ -39,7 +39,7 @@ const LocationSection = ({ showContactDetails = false, className }: LocationSect
             </div>
             <div className="flex items-center justify-center gap-2.5 rounded-lg border border-neutral-200 bg-neutral-50 px-4 py-3">
               <Mail className="h-4 w-4 shrink-0 text-brand" />
-              <span className="text-sm text-brand-dark">info@kembumijati.com.my</span>
+              <span className="text-sm text-brand-dark">bumijati4114@gmail.com</span>
             </div>
             <div className="flex items-center justify-center gap-2.5 rounded-lg border border-neutral-200 bg-neutral-50 px-4 py-3">
               <Clock className="h-4 w-4 shrink-0 text-brand" />

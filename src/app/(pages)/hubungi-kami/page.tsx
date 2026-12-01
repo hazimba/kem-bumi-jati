@@ -22,7 +22,7 @@ const SIDE_IMAGE = "https://images.kembumijati.com/kem_bumi_jati_header_backgrou
 
 const WHATSAPP_DISPLAY = "+6016 229 4114";
 const WHATSAPP_URL = "https://wa.me/60162294114";
-const EMAIL = "info@kembumijati.com";
+const EMAIL = "bumijati4114@gmail.com";
 
 const HubungiKamiPage = async () => {
   const bannerImage = await getPageBannerBySlug("hubungi-kami", DEFAULT_BANNER);
