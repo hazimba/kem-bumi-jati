@@ -58,11 +58,11 @@ const GalleryTabs = ({ types, images }: Props) => {
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
               />
 
-              <div className="p-3">
+              {/* <div className="p-3">
                 <p className="text-xs font-medium uppercase tracking-wider text-[#1f6b3a]">{img.type_label}</p>
 
                 {img.caption && <h3 className="text-sm font-semibold text-foreground">{img.caption}</h3>}
-              </div>
+              </div> */}
             </div>
           </AnimatedItem>
         ))}
