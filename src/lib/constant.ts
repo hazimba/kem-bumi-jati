@@ -24,7 +24,8 @@ export const NAV_LINKS = [
 
 export const slides = [
   {
-    image: "https://images.kembumijati.com/kem_bumi_jati_header_background_img/hero/1000156967.jpg?width=1200&quality=80",
+    image:
+      "https://images.kembumijati.com/kem_bumi_jati_header_background_img/file_000000006e4c8211bb688ad5938e1e44.png?width=1200&quality=80",
     tint: "from-black/80 via-black/50 to-black/30",
     eyebrow: "Jalan Kebun, Shah Alam, Selangor",
     heading: "SELAMAT DATANG KE KEM BUMI JATI",

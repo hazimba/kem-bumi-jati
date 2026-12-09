@@ -21,7 +21,8 @@ const ORANGE = "#D4A24C";
 
 const DEFAULT_BANNER = "https://images.kembumijati.com/kem_bumi_jati_header_background_img/1000144361.jpg";
 const ABOUT_IMAGE = "https://images.kembumijati.com/kem_bumi_jati_header_background_img/WhatsApp%20Image%202026-11-12%20at%2011.52.42.jpeg";
-const MAP_IMAGE = "https://images.kembumijati.com/kem_bumi_jati_header_background_img/LAYOUT%20KEM%202026.jpg";
+const MAP_IMAGE =
+  "https://images.kembumijati.com/kem_bumi_jati_header_background_img/gambar%20bawah%20fix%20tak%20perlu%20tekan.%20kalau%20boleh%20buat%20full%20frame.JPG";
 // const VIDEO_ID = "wdxeBjvC2FU";
 
 const objektif = [
@@ -127,20 +128,8 @@ const LatarBelakangPage = async () => {
           </article>
         </section>
 
-        <section className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-[1.5fr_1fr]">
-          <ImagePreviewUrlDialog
-            src={MAP_IMAGE}
-            alt="Peta dan layout Kem Bumi Jati"
-            title="Peta & Layout Kem"
-            // buttonLabel="Lihat Peta & Layout Kem"
-          />
-
-          {/* <div>
-            <h3 className="text-xl font-bold text-neutral-800 dark:text-neutral-100">Video Masuk Kem</h3>
-            <div className="mt-3">
-              <YouTubeFacade videoId={VIDEO_ID} title="Kem Bumi Jati Video" />
-            </div>
-          </div> */}
+        <section className="mt-10 flex flex-col items-center justify-center gap-4 text-center">
+          <Image src={MAP_IMAGE} alt="Peta dan layout Kem Bumi Jati" width={400} height={300} unoptimized className="md:w-1/2 w-full" />
         </section>
       </div>
     </main>
