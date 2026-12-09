@@ -21,9 +21,25 @@ type PageBannerProps = {
  *   />
  */
 const PageBanner = ({ title, image, breadcrumbs = [], imageAlt = "" }: PageBannerProps) => {
+  const isLatarBelakangPage = title.toLowerCase() === "latar belakang";
+  const isLocationPage = title.toLowerCase() === "lokasi kami";
+  const isHubungiKamiPage = title.toLowerCase() === "hubungi kami";
+  const isDewanKuliahPage = title.toLowerCase() === "dewan kuliah";
+  const isBilikUrusSetiaPage = title.toLowerCase() === "bilik urusetia";
+
   return (
     <section className="relative h-44 w-full overflow-hidden sm:h-60 lg:h-72">
-      <Image src={image} alt={imageAlt} fill priority unoptimized className="object-cover" loading="eager" />
+      <Image
+        src={image}
+        alt={imageAlt}
+        fill
+        priority
+        unoptimized
+        className={`object-cover ${isLatarBelakangPage ? "object-[center_15%]" : ""} ${isLocationPage ? "object-[center_65%]" : ""} ${
+          isHubungiKamiPage || isBilikUrusSetiaPage ? "object-[center_45%]" : ""
+        } ${isDewanKuliahPage ? "object-[center_55%]" : ""}`}
+        loading="eager"
+      />
       {/* dark overlay, stronger on the left so the text stays readable */}
       <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/50 to-black/10" />
 

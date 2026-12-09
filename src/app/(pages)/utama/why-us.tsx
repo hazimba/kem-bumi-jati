@@ -21,6 +21,7 @@ const clients: Client[] = [
   { name: "RELA", logo: "/assets/logo_rela.jpeg" },
   { name: "UITM", logo: "/assets/logo_uitm.png" },
   { name: "UPSI", logo: "/assets/logo_upsi.png" },
+  { name: "KEMAS", logo: "/assets/logo-kemas.jpg" },
 ];
 
 const WhyChooseSection = async () => {
