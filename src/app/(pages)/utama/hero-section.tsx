@@ -74,6 +74,7 @@ const HeroSection = () => {
   };
 
   const slide = slides[index];
+  const isLihatKemudahanSlide = slide.cta?.label === "Lihat Kemudahan";
 
   return (
     <section
@@ -111,7 +112,7 @@ const HeroSection = () => {
               sizes="100vw"
               quality={75}
               className={cn(
-                "object-cover transition-transform ease-linear will-change-transform",
+                `object-cover transition-transform ease-linear will-change-transform ${isLihatKemudahanSlide ? "object-[center_10%]" : ""}`,
                 isActive && !reducedMotion && "scale-105 duration-[7000ms]",
                 isActive && reducedMotion && "scale-100"
               )}
