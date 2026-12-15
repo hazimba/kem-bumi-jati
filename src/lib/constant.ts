@@ -44,7 +44,7 @@ export const slides = [
     image:
       "https://images.kembumijati.com/kem_bumi_jati_header_background_img/hero/WhatsApp%20Image%202026-10-23%20at%2021.27.14.jpeg?width=1200&quality=80",
     tint: "from-black/75 via-black/45 to-black/25",
-    eyebrow: "",
+    eyebrow: "DIPERCAYAI SEJAK 1993",
     heading: "Jalan Kebun, Shah Alam, Selangor",
     description: "Kem Bumi Jati merupakan pusat latihan dan kem motivasi profesional sejak 1993 di Shah Alam, Selangor.",
     cta: { label: "Hubungi Kami", href: "/hubungi-kami" },
