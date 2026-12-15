@@ -93,7 +93,7 @@ const Footer = () => {
 
           <div className="md:col-span-2 grid grid-cols-2 md:grid-cols-2 gap-8">
             <div className="space-y-3">
-              <h3 className="font-bold text-[#20272D] border-b border-gray-700 pb-2">PAUTAN PANTAS</h3>
+              <h3 className="font-bold text-[#20272D] dark:text-white border-b border-gray-700 pb-2">PAUTAN PANTAS</h3>
               <div className="text-sm space-y-3 flex flex-col">
                 <Link className="pt-1 italic" href="/latar-belakang">
                   Tentang Kami
@@ -118,9 +118,9 @@ const Footer = () => {
             </div>
 
             <div className="space-y-3">
-              <h3 className="font-bold text-[#20272D] border-b border-gray-700 pb-2">HUBUNGI</h3>
+              <h3 className="font-bold text-[#20272D] border-b border-gray-700 pb-2 dark:text-white">HUBUNGI</h3>
               <div className="text-sm space-y-4">
-                <p className="font-semibold text-[#20272D]">0162294114</p>
+                <p className="font-semibold">0162294114</p>
                 <div className="space-y-1">
                   <p>Lot 3319, Jalan Kem Bumi Jati</p>
                   <p>Batu 7, Jalan Kebun, Seksyen 30</p>

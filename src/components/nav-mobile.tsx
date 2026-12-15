@@ -1,13 +1,13 @@
 "use client";
 
-import { useState, useTransition } from "react";
-import { useRouter } from "next/navigation";
 import { ModeToggle } from "@/components/mode-toggle";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 import { NAV_LINKS } from "@/lib/constant";
 import { cn } from "@/lib/utils";
 import { ChevronDown, Menu } from "lucide-react";
+import { useRouter } from "next/navigation";
+import { useState, useTransition } from "react";
 
 interface NavigationMobileProps {
   isOverlay?: boolean;
@@ -58,16 +58,11 @@ const NavigationMobile = ({ isOverlay }: NavigationMobileProps) => {
           <div className="flex h-full flex-col overflow-y-auto">
             <div className="border-b p-6">
               <SheetTitle className="font-serif text-2xl font-normal">Kem Bumi Jati</SheetTitle>
-              <p className="mt-1 text-sm text-muted-foreground">Since 1993 · Nature Camp</p>
+              <p className="mt-1 text-sm text-muted-foreground">Sejak 1993 · Kem Alam</p>
             </div>
 
             <nav className="flex-1 py-8">
               <div className="space-y-2">
-                <div className="flex items-center justify-between px-6">
-                  <h3 className="text-lg font-medium">Menu</h3>
-                  <ModeToggle />
-                </div>
-
                 {NAV_LINKS.map((link) => {
                   const isExpanded = expanded === link.href;
 
@@ -122,9 +117,12 @@ const NavigationMobile = ({ isOverlay }: NavigationMobileProps) => {
                 })}
               </div>
             </nav>
-
+            <div className="flex items-center justify-between px-6 py-4 border-t">
+              <div className="text-sm font-medium">Theme</div>
+              <ModeToggle />
+            </div>
             <div className="border-t p-6 space-y-4">
-              <p className="text-center text-xs text-muted-foreground">Explore • Adventure • Memories</p>
+              <p className="text-center text-xs text-muted-foreground">Teroka • Pengembaraan • Kenangan</p>
             </div>
           </div>
         </SheetContent>

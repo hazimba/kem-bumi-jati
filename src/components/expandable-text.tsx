@@ -18,21 +18,21 @@ export default function ExpandableText({ text, maxWords = 50, className = "" }: 
 
   return (
     <>
+      {/* Mobile */}
       <p className={`${className} sm:hidden`}>
-        {shouldTruncate && !expanded ? (
-          <button type="button" onClick={() => setExpanded(true)} className="text-left">
-            {truncatedText}... <p className="font-semibold text-green-700 hover:underline dark:text-green-400">See more</p>
-          </button>
-        ) : (
-          <button type="button" onClick={() => setExpanded(false)} className="text-left">
-            {text}
-            {shouldTruncate && (
-              <>
-                {" "}
-                <p className="font-semibold text-green-700 hover:underline dark:text-green-400">See less</p>
-              </>
-            )}
-          </button>
+        {shouldTruncate && !expanded ? `${truncatedText}...` : text}
+
+        {shouldTruncate && (
+          <>
+            {" "}
+            <button
+              type="button"
+              onClick={() => setExpanded((prev) => !prev)}
+              aria-expanded={expanded}
+              className="inline cursor-pointer whitespace-nowrap font-semibold text-green-700 hover:underline dark:text-green-400">
+              {expanded ? "See less" : "See more"}
+            </button>
+          </>
         )}
       </p>
 

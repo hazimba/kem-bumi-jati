@@ -1,4 +1,5 @@
 import AnimatedText from "@/components/animated-text-fade-in";
+import ExpandableText from "@/components/expandable-text";
 import { Button } from "@/components/ui/button";
 import { ExternalLink } from "lucide-react";
 import Image from "next/image";
@@ -26,15 +27,20 @@ const LocationBanner = () => {
               Lokasi Strategik Kem Bumi Jati di Shah Alam
             </AnimatedText>
 
-            <AnimatedText as="p" className="mt-3 text-base leading-relaxed sm:text-lg" delay={0.2} duration={0.8}>
+            <ExpandableText
+              maxWords={20}
+              className="mt-3 text-base leading-relaxed sm:text-lg"
+              text="Terletak di Jalan Kebun, Shah Alam, Selangor, Kem Bumi Jati menyediakan lokasi untuk pelbagai program motivasi, kem kepimpinan, latihan berkumpulan dan aktiviti pembangunan diri. Persekitaran kem serta kemudahan yang disediakan menjadikannya pilihan untuk penganjuran program sekolah, organisasi dan kumpulan."
+            />
+            {/* <AnimatedText as="p" className="mt-3 text-base leading-relaxed sm:text-lg" delay={0.2} duration={0.8}>
               Terletak di Jalan Kebun, Shah Alam, Selangor, Kem Bumi Jati menyediakan lokasi untuk pelbagai program motivasi, kem
               kepimpinan, latihan berkumpulan dan aktiviti pembangunan diri. Persekitaran kem serta kemudahan yang disediakan menjadikannya
               pilihan untuk penganjuran program sekolah, organisasi dan kumpulan.
-            </AnimatedText>
+            </AnimatedText> */}
           </div>
         </div>
 
-        <Button variant="secondary" className="mt-6 hover:bg-primary">
+        <Button variant="secondary" className="mt-6 hover:bg-primary p-0">
           <Link
             href={MAPS_URL}
             target="_blank"
