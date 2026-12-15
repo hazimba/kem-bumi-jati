@@ -5,6 +5,7 @@ import { useRouter, usePathname } from "next/navigation";
 import { ExternalLink } from "lucide-react";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { Button } from "@/components/ui/button";
+import { cn } from "cn";
 
 const WhatsAppIcon = ({ className }: { className?: string }) => (
   <svg viewBox="0 0 24 24" className={className} fill="currentColor" xmlns="http://www.w3.org/2000/svg">
@@ -16,6 +17,27 @@ const WhatsAppButton = () => {
   const [isOpen, setIsOpen] = useState(false);
   const router = useRouter();
   const pathname = usePathname();
+  const [scrolled, setScrolled] = useState(false);
+
+  const isHome = pathname === "/";
+
+  useEffect(() => {
+    if (!isHome) return;
+
+    const handleScroll = () => {
+      setScrolled(window.scrollY > 100);
+    };
+
+    handleScroll();
+
+    window.addEventListener("scroll", handleScroll, {
+      passive: true,
+    });
+
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+    };
+  }, [isHome]);
 
   useEffect(() => {
     if (pathname === "/" && sessionStorage.getItem("scrollToCalendar") === "true") {
@@ -86,8 +108,15 @@ const WhatsAppButton = () => {
 
   return (
     <>
-      <div className="fixed bottom-6 left-0 right-0 z-50 pointer-events-none">
-        <div className="max-w-7xl mx-auto px-6 flex justify-end gap-3 items-center">
+      <div
+        className={cn(
+          "fixed bottom-6 left-0 right-0 z-50 pointer-events-none",
+          isHome && [
+            "transition-all duration-300 ease-in-out",
+            scrolled ? "opacity-100 translate-y-0 visible" : "opacity-0 translate-y-5 invisible",
+          ]
+        )}>
+        <div className="max-w-7xl mx-auto px-6 flex justify-end items-center">
           <div className="p-1.5 rounded-full dark:border-neutral-800 bg-white border dark:!bg-white shadow-lg flex gap-3 items-center pointer-events-auto">
             <a
               href={whatsappUrl}
@@ -99,6 +128,7 @@ const WhatsAppButton = () => {
               <div className="flex items-center justify-center">
                 <WhatsAppIcon className="h-5 w-5" />
               </div>
+
               <span className="max-w-0 overflow-hidden whitespace-nowrap font-bold text-sm transition-all duration-300 group-hover:max-w-xs group-hover:ml-3">
                 Hubungi Kami
               </span>

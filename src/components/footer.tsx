@@ -3,7 +3,7 @@ import Link from "next/link";
 
 const Footer = () => {
   return (
-    <footer className="bg-secondary text-white py-12">
+    <footer className="bg-[#F4F1E8] text-[#20272D] dark:bg-[#20272D] dark:text-neutral-400 py-12">
       <div className="max-w-7xl mx-auto px-4 md:px-8">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
           <div className="space-y-4">
@@ -34,7 +34,7 @@ const Footer = () => {
                   width="16"
                   height="16"
                   fill="none"
-                  stroke="#ffffff"
+                  stroke="#20272D"
                   strokeWidth="2"
                   strokeLinecap="round"
                   strokeLinejoin="round"
@@ -55,7 +55,7 @@ const Footer = () => {
                   width="16"
                   height="16"
                   fill="none"
-                  stroke="#ffffff"
+                  stroke="#20272D"
                   strokeWidth="2"
                   strokeLinecap="round"
                   strokeLinejoin="round"
@@ -77,7 +77,7 @@ const Footer = () => {
                   width="16"
                   height="16"
                   fill="none"
-                  stroke="#ffffff"
+                  stroke="#20272D"
                   strokeWidth="2"
                   strokeLinecap="round"
                   strokeLinejoin="round"
@@ -93,7 +93,7 @@ const Footer = () => {
 
           <div className="md:col-span-2 grid grid-cols-2 md:grid-cols-2 gap-8">
             <div className="space-y-3">
-              <h3 className="font-bold text-white border-b border-gray-700 pb-2">PAUTAN PANTAS</h3>
+              <h3 className="font-bold text-[#20272D] border-b border-gray-700 pb-2">PAUTAN PANTAS</h3>
               <div className="text-sm space-y-3 flex flex-col">
                 <Link className="pt-1 italic" href="/latar-belakang">
                   Tentang Kami
@@ -108,7 +108,7 @@ const Footer = () => {
                 <Link className="pt-1 italic" href="/galeri">
                   Galeri
                 </Link>
-                <Link className="pt-1 italic" href="/lokasi">
+                <Link className="pt-1 italic" href="/lokasi-kami">
                   Lokasi
                 </Link>
                 <Link className="pt-1 italic" href="/hubungi-kami">
@@ -118,9 +118,9 @@ const Footer = () => {
             </div>
 
             <div className="space-y-3">
-              <h3 className="font-bold text-white border-b border-gray-700 pb-2">HUBUNGI</h3>
+              <h3 className="font-bold text-[#20272D] border-b border-gray-700 pb-2">HUBUNGI</h3>
               <div className="text-sm space-y-4">
-                <p className="font-semibold text-gray-200">0162294114</p>
+                <p className="font-semibold text-[#20272D]">0162294114</p>
                 <div className="space-y-1">
                   <p>Lot 3319, Jalan Kem Bumi Jati</p>
                   <p>Batu 7, Jalan Kebun, Seksyen 30</p>
